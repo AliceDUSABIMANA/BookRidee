@@ -1,0 +1,17 @@
+    
+{
+  "name": "bookride",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "concurrently -n BACKEND,FRONTEND \"npm run backend\" \"npm run frontend\"",
+    "backend": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend run dev -- --open /login"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.6"
+  }
+}
